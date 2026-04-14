@@ -2,7 +2,9 @@
 
 An enterprise-grade B2B Applicant Tracking System (ATS) dashboard designed for hiring teams to quickly parse resumes, compare them against job descriptions, and view deterministic matching scores.
 
-![Dashboard Preview](https://via.placeholder.com/800x400.png?text=Resume+Matcher+Dashboard+Screenshot)
+<img width="1919" height="831" alt="image" src="https://github.com/user-attachments/assets/7c9b76f4-a47b-4a46-a2d0-d913fdac3922" />
+
+<img width="1067" height="463" alt="image" src="https://github.com/user-attachments/assets/f0d36508-6734-4496-a80a-4136962f514e" />
 
 ## 🌟 Key Features
 
