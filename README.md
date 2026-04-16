@@ -1,4 +1,4 @@
-# Hidani-Tech-Resume-ATS
+# Resume-ATS
 
 An enterprise-grade B2B Applicant Tracking System (ATS) dashboard designed for hiring teams to quickly parse resumes, compare them against job descriptions, and view deterministic matching scores.
 
